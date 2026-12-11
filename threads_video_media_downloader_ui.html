@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Threads Video, Foto & Voice Downloader HD Gratis - ThreadSavePro</title>
+    <meta name="description" content="Download video Threads by Instagram, foto carousel, dan voice note kualitas HD 1080p gratis secara online, cepat, dan tanpa aplikasi.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        threads: {
+                            black: '#101010',
+                            dark: '#181818',
+                            gray: '#777777',
+                            light: '#F3F5F7',
+                            border: '#E5E7EB',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-threads-light text-threads-black font-sans antialiased flex flex-col min-h-screen">
+
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-9 h-9 bg-threads-black rounded-xl flex items-center justify-center text-white font-black text-xl shadow-sm">
+                    <i class="fa-brands fa-threads"></i>
+                </div>
+                <span class="font-black text-xl tracking-tight text-threads-black">ThreadSave<span class="text-slate-500 font-bold">Pro</span></span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-500">
+                <a href="tiktok.html" class="hover:text-threads-black transition">TikTok</a>
+                <a href="ig.html" class="hover:text-threads-black transition">IG Reels</a>
+                <a href="youtube.html" class="hover:text-threads-black transition">YT & Shorts</a>
+                <a href="x.html" class="hover:text-threads-black transition">X (Twitter)</a>
+                <a href="#" class="text-threads-black border-b-2 border-threads-black pb-1 font-bold">Threads</a>
+                <a href="facebook.html" class="hover:text-threads-black transition">Facebook</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <span class="text-[11px] font-bold px-3 py-1 bg-slate-100 text-threads-black border border-slate-300 rounded-full">
+                    Video & Foto HD
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto w-full px-4 pt-4">
+        <div class="w-full bg-slate-200/80 border-2 border-dashed border-slate-300 rounded-xl p-3 flex flex-col items-center justify-center min-h-[90px] text-center">
+            <span class="text-[10px] uppercase tracking-widest font-semibold text-slate-400 bg-white px-2 py-0.5 rounded mb-1">Advertisement • Top Leaderboard (728x90 / Responsive)</span>
+            <p class="text-xs text-slate-500">Kode Iklan Utama di Atas Layar (AdSense / Adsterra)</p>
+        </div>
+    </div>
+
+    <main class="flex-grow max-w-7xl mx-auto w-full px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <aside class="hidden lg:flex lg:col-span-2 flex-col gap-4 sticky top-20">
+            <div class="w-full bg-slate-200/80 border-2 border-dashed border-slate-300 rounded-xl p-3 flex flex-col items-center justify-center min-h-[520px] text-center">
+                <span class="text-[10px] uppercase tracking-widest font-semibold text-slate-400 bg-white px-2 py-0.5 rounded mb-2">Ad Slot</span>
+                <p class="text-xs font-medium text-slate-600">Left Skyscraper<br>(160x600)</p>
+                <p class="text-[11px] text-slate-400 mt-2">Sticky mengikuti scroll</p>
+            </div>
+        </aside>
+
+        <div class="lg:col-span-8 flex flex-col gap-6">
+
+            <section class="bg-threads-black text-white rounded-3xl shadow-xl border border-slate-800 p-6 sm:p-10 text-center relative overflow-hidden">
+                <div class="absolute -top-24 -right-24 w-64 h-64 border border-white/10 rounded-full pointer-events-none"></div>
+                <div class="absolute -bottom-28 -left-28 w-72 h-72 border border-white/10 rounded-full pointer-events-none"></div>
+
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-slate-200 mb-4">
+                    <i class="fa-brands fa-threads text-white text-sm"></i>
+                    <span>Threads Video, Foto & Audio Saver</span>
+                </div>
+
+                <h1 class="text-2xl sm:text-4xl font-black tracking-tight mb-3 text-white">
+                    Threads Video & Media Downloader
+                </h1>
+                <p class="text-sm sm:text-base text-slate-300 max-w-xl mx-auto mb-7">
+                    Unduh video dari postingan Threads (by Instagram), gambar resolusi asli, dan rekaman suara (voice note) ke format MP4/MP3 secara gratis.
+                </p>
+
+                <form id="threadsForm" class="max-w-2xl mx-auto relative z-10">
+                    <div class="flex flex-col sm:flex-row gap-2.5 p-2 bg-white rounded-2xl shadow-xl border-2 border-transparent focus-within:border-slate-400 transition">
+                        <div class="relative flex-grow flex items-center min-w-0">
+                            <i class="fa-brands fa-threads text-threads-black pl-3.5 text-xl shrink-0"></i>
+                            <input 
+                                type="url" 
+                                id="threadsUrlInput" 
+                                placeholder="Tempel tautan Threads di sini (https://www.threads.net/@.../post/...)" 
+                                class="w-full min-w-0 bg-transparent px-3 py-3 text-sm sm:text-base text-slate-900 placeholder-slate-400 focus:outline-none"
+                                required
+                            >
+                            <button type="button" onclick="handlePaste()" class="mr-1.5 px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-threads-black rounded-xl text-xs font-bold transition flex items-center gap-1.5 shrink-0">
+                                <i class="fa-regular fa-paste"></i> Tempel
+                            </button>
+                        </div>
+                        <button type="submit" id="submitBtn" class="bg-threads-black hover:bg-neutral-800 active:scale-[0.98] text-white font-bold px-8 py-3.5 rounded-xl shadow-lg transition flex items-center justify-center gap-2 shrink-0">
+                            <span>Download</span>
+                            <i class="fa-solid fa-download"></i>
+                        </button>
+                    </div>
+                </form>
+
+                <div id="statusMessage" class="hidden max-w-2xl mx-auto mt-4 p-3 rounded-xl text-xs sm:text-sm font-medium"></div>
+            </section>
+
+            <div class="w-full bg-slate-200/80 border-2 border-dashed border-slate-300 rounded-2xl p-4 flex flex-col items-center justify-center min-h-[150px] text-center">
+                <span class="text-[10px] uppercase tracking-widest font-semibold text-slate-400 bg-white px-2 py-0.5 rounded mb-1">Advertisement • Below Input Slot (336x280 / Native)</span>
+                <p class="text-xs text-slate-500">Posisi klik tertinggi tepat di bawah kolom input link Threads.</p>
+            </div>
+
+            <div id="loadingState" class="hidden bg-white rounded-2xl border border-slate-200 p-8 text-center shadow-sm">
+                <div class="inline-block w-11 h-11 border-4 border-slate-200 border-t-threads-black rounded-full animate-spin mb-3"></div>
+                <p class="font-bold text-slate-800">Mengambil Media dari Threads...</p>
+                <p class="text-xs text-slate-400 mt-1">Memproses video MP4 HD & file media asli</p>
+            </div>
+
+            <section id="resultSection" class="hidden bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+                <div class="bg-threads-black text-white px-6 py-3.5 flex items-center justify-between">
+                    <span class="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-2">
+                        <i class="fa-solid fa-circle-check text-emerald-400"></i> Media Threads Siap Diunduh
+                    </span>
+                    <button onclick="resetDownloader()" class="text-xs font-semibold text-slate-300 hover:text-white transition">
+                        <i class="fa-solid fa-rotate-left mr-1"></i> Unduh Postingan Lain
+                    </button>
+                </div>
+
+                <div class="p-6 flex flex-col md:flex-row gap-6 items-center">
+                    <div class="w-48 sm:w-56 shrink-0 relative rounded-2xl overflow-hidden bg-threads-black aspect-[9/14] shadow-md border border-slate-200">
+                        <img id="videoThumb" src="https://placehold.co/360x560/101010/ffffff?text=Threads+Preview" alt="Thumbnail Threads" class="w-full h-full object-cover">
+                        <div class="absolute top-2.5 left-2.5 bg-threads-black/85 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-md border border-white/20">
+                            THREADS HD
+                        </div>
+                    </div>
+
+                    <div class="flex-grow w-full">
+                        <div class="flex items-center gap-2 mb-1.5">
+                            <span class="px-2 py-0.5 bg-slate-100 text-threads-black border border-slate-200 text-[11px] font-bold rounded">Threads HD</span>
+                            <span id="videoAuthor" class="text-xs font-bold text-slate-600">@threads_user</span>
+                        </div>
+                        <h3 id="videoTitle" class="font-bold text-base sm:text-lg text-slate-900 line-clamp-2 mb-4">
+                            Caption postingan Threads akan tampil di sini...
+                        </h3>
+
+                        <div class="w-full bg-slate-100 border border-dashed border-slate-300 rounded-xl p-2.5 mb-4 text-center">
+                            <span class="text-[10px] font-bold text-slate-500 uppercase block">Sponsored Link</span>
+                            <p class="text-xs text-slate-800 font-semibold">⚡ Unduh Video Threads Tanpa Kompresi (Klik Iklan)</p>
+                        </div>
+
+                        <div class="space-y-2.5">
+                            <a id="btnDownloadHd" href="#" target="_blank" rel="noopener noreferrer" onclick="openAdModal(event, 'Threads Video MP4 (Full HD 1080p)')" class="w-full flex items-center justify-between p-3.5 rounded-xl bg-threads-black hover:bg-neutral-800 text-white font-bold shadow-md transition">
+                                <span class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-film"></i>
+                                    <span>Download Video MP4 (Full HD)</span>
+                                </span>
+                                <span class="text-xs bg-white/15 px-2.5 py-1 rounded-lg">1080p</span>
+                            </a>
+
+                            <a id="btnDownloadAudio" href="#" target="_blank" rel="noopener noreferrer" onclick="openAdModal(event, 'Audio / Voice Note Threads (MP3)')" class="w-full flex items-center justify-between p-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-threads-black font-semibold border border-slate-200 transition">
+                                <span class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-microphone-lines text-threads-black"></i>
+                                    <span>Download Audio / Voice (MP3)</span>
+                                </span>
+                                <span class="text-xs bg-slate-200 px-2.5 py-1 rounded-lg text-slate-700">MP3</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-2xl border border-slate-200 p-5">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Rekomendasi Sponsor (Multiplex Ads)</span>
+                    <span class="text-[10px] text-slate-400">AdSense / MGID</span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                    <div class="bg-slate-100 border border-dashed border-slate-300 rounded-xl p-3 text-center h-32 flex flex-col justify-center">
+                        <span class="text-xs font-semibold text-slate-500">Native Ad #1</span>
+                        <span class="text-[10px] text-slate-400 mt-1">Sponsor</span>
+                    </div>
+                    <div class="bg-slate-100 border border-dashed border-slate-300 rounded-xl p-3 text-center h-32 flex flex-col justify-center">
+                        <span class="text-xs font-semibold text-slate-500">Native Ad #2</span>
+                        <span class="text-[10px] text-slate-400 mt-1">Sponsor</span>
+                    </div>
+                    <div class="bg-slate-100 border border-dashed border-slate-300 rounded-xl p-3 text-center h-32 flex flex-col justify-center">
+                        <span class="text-xs font-semibold text-slate-500">Native Ad #3</span>
+                        <span class="text-[10px] text-slate-400 mt-1">Sponsor</span>
+                    </div>
+                    <div class="bg-slate-100 border border-dashed border-slate-300 rounded-xl p-3 text-center h-32 flex flex-col justify-center">
+                        <span class="text-xs font-semibold text-slate-500">Native Ad #4</span>
+                        <span class="text-[10px] text-slate-400 mt-1">Sponsor</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-6">
+                <div>
+                    <h2 class="text-xl font-extrabold text-slate-900 mb-2">Cara Download Video, Foto & Voice Note Threads ke Galeri</h2>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        ThreadSavePro memudahkan Anda menyimpan konten video, gambar resolusi tinggi, maupun postingan suara (voice threads) dari aplikasi Threads by Instagram langsung ke ponsel Android, iPhone, atau komputer secara gratis.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                        <div class="w-8 h-8 rounded-lg bg-threads-black text-white font-bold flex items-center justify-center mb-3">1</div>
+                        <h3 class="font-bold text-sm text-slate-900 mb-1">Salin Tautan Postingan Threads</h3>
+                        <p class="text-xs text-slate-500">Buka aplikasi Threads, cari postingan video atau foto yang ingin disimpan, ketuk ikon <strong>Bagikan (Pesawat Kertas)</strong> &gt; <strong>Salin Tautan</strong>.</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                        <div class="w-8 h-8 rounded-lg bg-threads-black text-white font-bold flex items-center justify-center mb-3">2</div>
+                        <h3 class="font-bold text-sm text-slate-900 mb-1">Tempel di ThreadSavePro</h3>
+                        <p class="text-xs text-slate-500">Tempel tautan Threads (<code>threads.net</code> atau <code>threads.com</code>) ke kolom putih di atas, lalu klik tombol <strong>Download</strong>.</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                        <div class="w-8 h-8 rounded-lg bg-threads-black text-white font-bold flex items-center justify-center mb-3">3</div>
+                        <h3 class="font-bold text-sm text-slate-900 mb-1">Simpan MP4 HD atau MP3</h3>
+                        <p class="text-xs text-slate-500">Klik tombol <strong>Download Video MP4 (Full HD)</strong> dan file media akan otomatis tersimpan ke perangkat Anda.</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <aside class="hidden lg:flex lg:col-span-2 flex-col gap-4 sticky top-20">
+            <div class="w-full bg-slate-200/80 border-2 border-dashed border-slate-300 rounded-xl p-3 flex flex-col items-center justify-center min-h-[520px] text-center">
+                <span class="text-[10px] uppercase tracking-widest font-semibold text-slate-400 bg-white px-2 py-0.5 rounded mb-2">Ad Slot</span>
+                <p class="text-xs font-medium text-slate-600">Right Skyscraper<br>(160x600)</p>
+                <p class="text-[11px] text-slate-400 mt-2">Sticky mengikuti scroll</p>
+            </div>
+        </aside>
+
+    </main>
+
+    <div id="stickyBottomAd" class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-300 shadow-lg z-50 px-3 py-2 flex items-center justify-center">
+        <div class="max-w-3xl w-full bg-slate-100 border border-dashed border-slate-300 rounded-lg h-14 flex items-center justify-between px-4">
+            <div class="text-left">
+                <span class="text-[9px] uppercase font-bold text-threads-black block">Sticky Anchor Ad (320x50 / 728x90)</span>
+                <span class="text-xs text-slate-700 font-medium">Iklan melayang di bawah layar (bisa ditutup user)</span>
+            </div>
+            <button onclick="document.getElementById('stickyBottomAd').remove()" class="w-7 h-7 rounded-full bg-slate-200 hover:bg-slate-300 text-slate-600 flex items-center justify-center text-xs" title="Tutup Iklan">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="downloadModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl text-center relative">
+            <button onclick="closeModal()" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="w-12 h-12 bg-threads-black text-white rounded-full flex items-center justify-center mx-auto mb-3 text-xl shadow-md">
+                <i class="fa-brands fa-threads"></i>
+            </div>
+            <h3 class="font-extrabold text-lg text-slate-900 mb-1">Media Threads Siap Diunduh!</h3>
+            <p id="modalFormatText" class="text-xs text-slate-500 mb-4">Threads Video MP4 (Full HD 1080p)</p>
+
+            <div class="w-full bg-slate-100 border-2 border-dashed border-slate-300 rounded-xl h-48 flex flex-col items-center justify-center mb-4 p-3">
+                <span class="text-[10px] font-bold uppercase text-slate-400">Modal Ad Slot (300x250)</span>
+                <p class="text-xs text-slate-500 mt-1">Iklan tampil saat pengguna mengonfirmasi unduhan</p>
+            </div>
+
+            <a id="finalDownloadLink" href="#" target="_blank" rel="noopener noreferrer" onclick="closeModal()" class="block w-full py-3.5 bg-threads-black hover:bg-neutral-800 text-white font-bold rounded-xl text-sm shadow-md transition">
+                Mulai Unduhan Sekarang
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-white border-t border-slate-200 mt-auto pb-20 pt-8">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-3">
+            <div class="flex flex-wrap justify-center gap-4 text-xs font-medium text-slate-500">
+                <a href="#" class="hover:text-threads-black">Tentang Kami</a>
+                <a href="#" class="hover:text-threads-black">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-threads-black">Syarat & Ketentuan</a>
+                <a href="#" class="hover:text-threads-black">DMCA</a>
+                <a href="#" class="hover:text-threads-black">Kontak</a>
+            </div>
+            <p class="text-xs text-slate-400">
+                &copy; 2026 ThreadSavePro. Alat pengunduh media Threads independen & tidak berafiliasi dengan Meta / Threads.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const THREADS_BACKEND_API = "https://savidpro.vercel.app/api/download"; 
+
+        const form = document.getElementById('threadsForm');
+        const urlInput = document.getElementById('threadsUrlInput');
+        const loadingState = document.getElementById('loadingState');
+        const resultSection = document.getElementById('resultSection');
+        const statusMessage = document.getElementById('statusMessage');
+
+        async function handlePaste() {
+            try {
+                const text = await navigator.clipboard.readText();
+                urlInput.value = text;
+                showMessage('Tautan Threads berhasil ditempel!', 'success');
+            } catch (err) {
+                urlInput.focus();
+                showMessage('Silakan tekan Ctrl+V atau tahan kolom input untuk menempel tautan.', 'info');
+            }
+        }
+
+        function showMessage(msg, type) {
+            statusMessage.textContent = msg;
+            statusMessage.classList.remove('hidden', 'bg-red-500/20', 'border-red-400/50', 'bg-emerald-500/20', 'border-emerald-400/50', 'bg-white/15', 'border-white/30', 'border');
+            statusMessage.classList.add('border', 'text-white');
+            
+            if (type === 'error') {
+                statusMessage.classList.add('bg-red-500/20', 'border-red-400/50');
+            } else if (type === 'success') {
+                statusMessage.classList.add('bg-emerald-500/20', 'border-emerald-400/50');
+            } else {
+                statusMessage.classList.add('bg-white/15', 'border-white/30');
+            }
+
+            setTimeout(() => {
+                statusMessage.classList.add('hidden');
+            }, 4500);
+        }
+
+        function isValidThreadsUrl(url) {
+            const lower = url.toLowerCase();
+            return lower.includes('threads.net') || lower.includes('threads.com');
+        }
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const url = urlInput.value.trim();
+            if (!url) return;
+
+            if (!isValidThreadsUrl(url)) {
+                showMessage('Tautan tidak valid! Harap masukkan link postingan dari Threads (contoh: https://www.threads.net/@.../post/...).', 'error');
+                return;
+            }
+
+            resultSection.classList.add('hidden');
+            loadingState.classList.remove('hidden');
+
+            try {
+                const response = await fetch(`${THREADS_BACKEND_API}?url=${encodeURIComponent(url)}`);
+                const data = await response.json();
+                if (!response.ok) throw new Error(data.detail || 'Gagal mengambil media dari Threads. Pastikan akun tidak dikunci.');
+
+                document.getElementById('videoTitle').textContent = data.title || 'Postingan Video Threads HD';
+                document.getElementById('videoAuthor').textContent = data.author ? `@${data.author}` : '@threads_creator';
+                document.getElementById('videoThumb').src = data.thumbnail || 'https://placehold.co/360x560/101010/ffffff?text=Threads+Preview';
+                document.getElementById('btnDownloadHd').href = data.download_url || '#';
+                document.getElementById('btnDownloadAudio').href = data.audio_url || data.download_url || '#';
+
+                loadingState.classList.add('hidden');
+                resultSection.classList.remove('hidden');
+                resultSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } catch (error) {
+                loadingState.classList.add('hidden');
+                showMessage(error.message || 'Terjadi kesalahan saat memproses tautan Threads.', 'error');
+            }
+        });
+
+        function resetDownloader() {
+            urlInput.value = '';
+            resultSection.classList.add('hidden');
+            urlInput.focus();
+        }
+
+        function openAdModal(event, formatLabel) {
+            const targetUrl = event.currentTarget.getAttribute('href');
+            if (!targetUrl || targetUrl === '#') {
+                event.preventDefault();
+                showMessage('Tautan unduhan tidak tersedia.', 'error');
+                return;
+            }
+            event.preventDefault();
+            document.getElementById('modalFormatText').textContent = formatLabel;
+            document.getElementById('finalDownloadLink').href = targetUrl;
+            document.getElementById('downloadModal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('downloadModal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
